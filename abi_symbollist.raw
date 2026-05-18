@@ -80,6 +80,7 @@ __drm_atomic_helper_private_obj_duplicate_state
 __drm_atomic_state_free
 __drm_crtc_commit_free
 __drm_debug
+__drm_debug_trace
 __drm_dev_dbg
 __drm_err
 __drm_gem_destroy_shadow_plane_state
@@ -91,6 +92,7 @@ __drm_printfn_err
 __drm_printfn_info
 __drm_printfn_line
 __drm_printfn_seq_file
+__drm_printfn_trace
 __drm_puts_coredump
 __drm_puts_seq_file
 __drmm_add_action_or_reset
