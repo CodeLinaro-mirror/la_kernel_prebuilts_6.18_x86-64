@@ -700,6 +700,7 @@ configfs_unregister_default_group
 configfs_unregister_subsystem
 consume_skb
 cont_write_begin
+contig_page_data
 copy_page
 cppc_get_perf_caps
 cpu_bit_bitmap
@@ -1447,6 +1448,7 @@ efi_tpm_final_log_size
 efivars_register
 efivars_unregister
 emergency_restart
+empty_zero_page
 enable_irq
 enable_work
 eth_commit_mac_addr_change
@@ -2001,6 +2003,7 @@ kstrtouint_from_user
 kstrtoul_from_user
 kstrtoull
 kstrtoull_from_user
+kthread_complete_and_exit
 kthread_create_on_node
 kthread_create_worker_on_node
 kthread_destroy_worker
