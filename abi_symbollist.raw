@@ -35,6 +35,7 @@ __const_udelay
 __copy_overflow
 __cpu_online_mask
 __cpu_possible_mask
+__cpu_present_mask
 __cpuhp_remove_state
 __cpuhp_setup_state
 __cpuhp_state_add_instance
@@ -357,8 +358,10 @@ _find_next_zero_bit
 _printk
 _raw_read_lock
 _raw_read_lock_bh
+_raw_read_lock_irqsave
 _raw_read_unlock
 _raw_read_unlock_bh
+_raw_read_unlock_irqrestore
 _raw_spin_lock
 _raw_spin_lock_bh
 _raw_spin_lock_irq
@@ -617,6 +620,7 @@ cdc_ncm_select_altsetting
 cdc_ncm_unbind
 cdc_parse_cdc_header
 cdev_add
+cdev_alloc
 cdev_del
 cdev_device_add
 cdev_device_del
@@ -713,12 +717,16 @@ cpu_latency_qos_request_active
 cpu_latency_qos_update_request
 cpu_number
 cpu_sibling_map
+cpufreq_cpu_get
 cpufreq_cpu_get_raw
+cpufreq_cpu_put
 cpufreq_generic_frequency_table_verify
 cpufreq_get_current_driver
 cpufreq_register_driver
+cpufreq_register_notifier
 cpufreq_show_cpus
 cpufreq_unregister_driver
+cpufreq_unregister_notifier
 cpus_read_lock
 cpus_read_unlock
 crc16
@@ -1489,6 +1497,7 @@ filemap_splice_read
 filemap_write_and_wait_range
 find_font
 find_iova
+find_pid_ns
 find_vma_intersection
 finish_open
 finish_wait
@@ -1507,6 +1516,7 @@ folio_end_read
 folio_mark_dirty
 folio_unlock
 folio_wait_stable
+for_each_kernel_tracepoint
 for_each_thermal_trip
 fput
 frame_vector_to_pages
@@ -1805,6 +1815,7 @@ inc_nlink
 inet_csk_get_port
 init_iova_domain
 init_net
+init_pid_ns
 init_special_inode
 init_uts_ns
 init_wait_entry
@@ -1942,6 +1953,7 @@ irq_set_chip
 irq_set_chip_and_handler_name
 irq_set_chip_data
 irq_set_irq_wake
+irq_stat
 irq_work_queue
 irq_work_sync
 is_acpi_data_node
@@ -2566,6 +2578,7 @@ phy_trigger_machine
 phy_write_mmd
 phy_write_paged
 phys_base
+pid_task
 pin_user_pages_fast
 pinconf_generic_dt_free_map
 pinconf_generic_dt_node_to_map
@@ -2968,6 +2981,7 @@ skb_tstamp_tx
 skb_unlink
 skip_spaces
 smp_call_function_any
+smp_call_function_many
 smp_call_function_single
 smp_call_function_single_async
 snd_card_disconnect
