@@ -121,6 +121,7 @@ __hci_cmd_send
 __hci_cmd_sync
 __hci_cmd_sync_ev
 __hid_register_driver
+__hid_report_raw_event
 __hw_addr_init
 __hw_addr_sync
 __hw_addr_sync_dev
@@ -1720,6 +1721,7 @@ hid_open_report
 hid_output_report
 hid_parse_report
 hid_report_raw_event
+hid_safe_input_report
 hid_unregister_driver
 hmm_range_fault
 hrtimer_active
@@ -3097,6 +3099,8 @@ snd_soc_acpi_intel_lnl_machines
 snd_soc_acpi_intel_lnl_sdw_machines
 snd_soc_acpi_intel_mtl_machines
 snd_soc_acpi_intel_mtl_sdw_machines
+snd_soc_acpi_intel_nvl_machines
+snd_soc_acpi_intel_nvl_sdw_machines
 snd_soc_acpi_intel_ptl_machines
 snd_soc_acpi_intel_ptl_sdw_machines
 snd_soc_acpi_intel_rpl_machines
