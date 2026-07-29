@@ -121,6 +121,7 @@ __hci_cmd_send
 __hci_cmd_sync
 __hci_cmd_sync_ev
 __hid_register_driver
+__hid_report_raw_event
 __hw_addr_init
 __hw_addr_sync
 __hw_addr_sync_dev
@@ -1434,6 +1435,7 @@ drmm_kfree
 drmm_kmalloc
 drmm_kms_helper_poll_init
 drmm_mode_config_init
+drmm_release_action
 drmm_writeback_connector_init
 drop_nlink
 drop_reasons_register_subsys
@@ -1512,7 +1514,9 @@ flow_rule_match_eth_addrs
 flow_rule_match_vlan
 flush_delayed_work
 flush_work
+folio_clear_dirty_for_io
 folio_end_read
+folio_mark_accessed
 folio_mark_dirty
 folio_unlock
 folio_wait_stable
@@ -1720,6 +1724,7 @@ hid_open_report
 hid_output_report
 hid_parse_report
 hid_report_raw_event
+hid_safe_input_report
 hid_unregister_driver
 hmm_range_fault
 hrtimer_active
@@ -2911,8 +2916,10 @@ set_memory_wb
 set_nlink
 set_normalized_timespec64
 set_page_dirty
+set_pages_array_uc
 set_pages_array_wb
 set_pages_array_wc
+set_pages_wb
 set_primary_fwnode
 setattr_copy
 setattr_prepare
@@ -2931,6 +2938,9 @@ sg_pcopy_from_buffer
 sget_dev
 sgl_alloc
 sgl_free
+shmem_read_folio_gfp
+shmem_truncate_range
+shmem_writeout
 shrinker_alloc
 shrinker_free
 shrinker_register
@@ -3097,6 +3107,8 @@ snd_soc_acpi_intel_lnl_machines
 snd_soc_acpi_intel_lnl_sdw_machines
 snd_soc_acpi_intel_mtl_machines
 snd_soc_acpi_intel_mtl_sdw_machines
+snd_soc_acpi_intel_nvl_machines
+snd_soc_acpi_intel_nvl_sdw_machines
 snd_soc_acpi_intel_ptl_machines
 snd_soc_acpi_intel_ptl_sdw_machines
 snd_soc_acpi_intel_rpl_machines
@@ -3454,6 +3466,7 @@ ttm_lru_bulk_move_fini
 ttm_lru_bulk_move_init
 ttm_lru_bulk_move_tail
 ttm_pool_alloc
+ttm_pool_fini
 ttm_pool_free
 ttm_resource_fini
 ttm_resource_free
@@ -3492,6 +3505,7 @@ typec_altmode_update_active
 typec_altmode_vdm
 typec_cable_altmode_enter
 typec_cable_altmode_exit
+typec_cable_altmode_unsupported
 typec_cable_get
 typec_cable_is_active
 typec_cable_put
