@@ -1733,6 +1733,7 @@ hrtimer_cb_get_time
 hrtimer_forward
 hrtimer_setup
 hrtimer_start_range_ns
+hrtimer_try_to_cancel
 hwrng_register
 hwrng_unregister
 i2c_acpi_client_count
